@@ -1,0 +1,104 @@
+{
+  "number": 2,
+  "title": "Bussipilet",
+  "language": "Python",
+  "intro": "  Bussipileti hind oleneb vanusest. Alla 7-aastased sõidavad tasuta (0 eurot).\n  Kuni 19-aastased ja 63-aastased või vanemad maksavad 1 euro. Kõik teised\n  maksavad 2 eurot. Kui vanus on alla 0 või üle 120, on see valesti sisestatud\n  ja hind on -1. Küsi kasutajalt vanus ja prindi hind. Viimane arv, mille\n  programm prindib, peab olema hind, ka siis, kui see on -1. Kui prindid\n  veateate, prindi see enne hinda.\n\n  sisend 1  sõitja vanus aastates (täisarv)\n  väljund   prindi pileti hind eurodes",
+  "tests": [
+    {
+      "given": [
+        "6"
+      ],
+      "call": null,
+      "expected": [
+        {
+          "name": "viimane prinditud arv",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "given": [
+        "7"
+      ],
+      "call": null,
+      "expected": [
+        {
+          "name": "viimane prinditud arv",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "given": [
+        "19"
+      ],
+      "call": null,
+      "expected": [
+        {
+          "name": "viimane prinditud arv",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "given": [
+        "20"
+      ],
+      "call": null,
+      "expected": [
+        {
+          "name": "viimane prinditud arv",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "given": [
+        "62"
+      ],
+      "call": null,
+      "expected": [
+        {
+          "name": "viimane prinditud arv",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "given": [
+        "63"
+      ],
+      "call": null,
+      "expected": [
+        {
+          "name": "viimane prinditud arv",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "given": [
+        "-5"
+      ],
+      "call": null,
+      "expected": [
+        {
+          "name": "viimane prinditud arv",
+          "value": "-1"
+        }
+      ]
+    },
+    {
+      "given": [
+        "121"
+      ],
+      "call": null,
+      "expected": [
+        {
+          "name": "viimane prinditud arv",
+          "value": "-1"
+        }
+      ]
+    }
+  ]
+}
